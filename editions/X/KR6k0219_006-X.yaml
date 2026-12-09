@@ -8,12 +8,12 @@ body:
   hash: sha256:e76df52907282435b62f90d52c268847996e59b67e738633a6f1fbb8b6c81ef9
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 終南家業卷下本, id: KR6k0219_X_3a-juan-start, juan_n: 3a, jhead: 終南家業卷下本}
-  - {type: 其他, offset: 0, content: 論心用雙持犯結制罪, id: KR6k0219_X_3a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1800, content: 辨二止并八九名義, id: KR6k0219_X_3a-mulu-2, level: '1'}
-  - {type: 其他, offset: 4177, content: 重釋事鈔持犯篇通塞文, id: KR6k0219_X_3a-mulu-3, level: '1'}
-  - {type: 其他, offset: 5610, content: 重答欽師境想問, id: KR6k0219_X_3a-mulu-4, level: '1'}
-  - {type: 其他, offset: 8672, content: 㭊然夢庵持犯四難, id: KR6k0219_X_3a-mulu-5, level: '1'}
-  - {type: 其他, offset: 8680, content: 前文, id: KR6k0219_X_3a-mulu-6, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 論心用雙持犯結制罪, id: KR6k0219_X_3a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1800, content: 辨二止并八九名義, id: KR6k0219_X_3a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4177, content: 重釋事鈔持犯篇通塞文, id: KR6k0219_X_3a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5610, content: 重答欽師境想問, id: KR6k0219_X_3a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8672, content: 㭊然夢庵持犯四難, id: KR6k0219_X_3a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8680, content: 前文, id: KR6k0219_X_3a-mulu-6, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8855, content: 終南家業卷下本, id: KR6k0219_X_3a-juan-end, juan_n: 3a, jhead: 終南家業卷下本}
 metadata:
   title: 終南家業
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X59/X59n1109.xml
     old_id: X59n1109
-hash: sha256:f259a7ef24ff219429acdcfebe667e77ab2fd5ac5ee7f1cca82713b0223373a8
+hash: sha256:69a3f6924a9687ad9504be34fcc4a897e8123a633e4e83e89d8845db7f21e38c

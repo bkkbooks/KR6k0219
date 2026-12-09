@@ -8,7 +8,7 @@ body:
   hash: sha256:6cb6117de5de69833ec1702d61506dd9cd55bdf81cb312ccf4d4e6f96552c357
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 終南家業卷上末, id: KR6k0219_X_1b-juan-start, juan_n: 1b, jhead: 終南家業卷上末}
-  - {type: 其他, offset: 0, content: 答日本芿法師教觀諸問, id: KR6k0219_X_1b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 答日本芿法師教觀諸問, id: KR6k0219_X_1b-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11672, content: 終南家業卷上末, id: KR6k0219_X_1b-juan-end, juan_n: 1b, jhead: 終南家業卷上末}
 metadata:
   title: 終南家業
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X59/X59n1109.xml
     old_id: X59n1109
-hash: sha256:0ea62c80a190c47eb9c7483514ebadcdb2684c427d0ff4b89df0cabf26ade018
+hash: sha256:0164935e7e71e783a44fc392339e8b5c02cf494afcf140df5807ad733d5c543c

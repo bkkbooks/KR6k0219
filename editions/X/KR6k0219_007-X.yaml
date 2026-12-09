@@ -8,13 +8,13 @@ body:
   hash: sha256:ba360a8af83e4233212aa891dffbc29af03427b6dd6c495543b0e18f8d34f4df
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 終南家業卷下末, id: KR6k0219_X_3b-juan-start, juan_n: 3b, jhead: 終南家業卷下末}
-  - {type: 其他, offset: 0, content: 雙單難辨, id: KR6k0219_X_3b-mulu-1, level: '2'}
-  - {type: 其他, offset: 3298, content: 止作難明, id: KR6k0219_X_3b-mulu-2, level: '2'}
-  - {type: 其他, offset: 5671, content: 事法難顯, id: KR6k0219_X_3b-mulu-3, level: '2'}
-  - {type: 其他, offset: 5911, content: 徵顯定道二戒, id: KR6k0219_X_3b-mulu-4, level: '1'}
-  - {type: 其他, offset: 7747, content: 略辨正用相從, id: KR6k0219_X_3b-mulu-5, level: '1'}
-  - {type: 其他, offset: 8137, content: 略議第七非體, id: KR6k0219_X_3b-mulu-6, level: '1'}
-  - {type: 其他, offset: 9042, content: 辨略教結犯, id: KR6k0219_X_3b-mulu-7, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 雙單難辨, id: KR6k0219_X_3b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3298, content: 止作難明, id: KR6k0219_X_3b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5671, content: 事法難顯, id: KR6k0219_X_3b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5911, content: 徵顯定道二戒, id: KR6k0219_X_3b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7747, content: 略辨正用相從, id: KR6k0219_X_3b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8137, content: 略議第七非體, id: KR6k0219_X_3b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9042, content: 辨略教結犯, id: KR6k0219_X_3b-mulu-7, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10454, content: 終南家業卷下末終, id: KR6k0219_X_3b-juan-end, juan_n: 3b, jhead: 終南家業卷下末終}
 metadata:
   title: 終南家業
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X59/X59n1109.xml
     old_id: X59n1109
-hash: sha256:5eb95e91325614fcc65218aebf2ab8b914adc00e55fbd0f4ea3c29e19a4f3576
+hash: sha256:b1cecb23757097e50ae88207ad7069ec60d99f2e88d99b56b5a6d78f5661314e

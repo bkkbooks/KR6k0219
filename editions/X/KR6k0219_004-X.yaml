@@ -8,12 +8,12 @@ body:
   hash: sha256:f9c0f07f3a5c52aa1d8fdebb3b50d41ac5e83e0fa4ebdc934225b708ff5786f2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 終南家業卷中本, id: KR6k0219_X_2a-juan-start, juan_n: 2a, jhead: 終南家業卷中本}
-  - {type: 其他, offset: 0, content: 重受戒父, id: KR6k0219_X_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 82, content: 初引據, id: KR6k0219_X_2a-mulu-2, level: '2'}
-  - {type: 其他, offset: 596, content: 二立義, id: KR6k0219_X_2a-mulu-3, level: '2'}
-  - {type: 其他, offset: 925, content: 三釋疑, id: KR6k0219_X_2a-mulu-4, level: '2'}
-  - {type: 其他, offset: 2732, content: 戒體正義直言, id: KR6k0219_X_2a-mulu-5, level: '1'}
-  - {type: 其他, offset: 9844, content: 四諍要論, id: KR6k0219_X_2a-mulu-6, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 重受戒父, id: KR6k0219_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 82, content: 初引據, id: KR6k0219_X_2a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 596, content: 二立義, id: KR6k0219_X_2a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 925, content: 三釋疑, id: KR6k0219_X_2a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2732, content: 戒體正義直言, id: KR6k0219_X_2a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9844, content: 四諍要論, id: KR6k0219_X_2a-mulu-6, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13454, content: 終南家業卷中本, id: KR6k0219_X_2a-juan-end, juan_n: 2a, jhead: 終南家業卷中本}
 metadata:
   title: 終南家業
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X59/X59n1109.xml
     old_id: X59n1109
-hash: sha256:41d4a442207880fc60febee737ebca916e13892669751eb9b2507a051119469a
+hash: sha256:73b1b65f260aeac76fe526a130eb7b77e2eb29d03d4adc44711e060a73d5d2aa

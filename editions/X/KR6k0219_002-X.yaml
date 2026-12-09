@@ -8,13 +8,13 @@ body:
   hash: sha256:d08b35c531cf947cd41d5a8ab60103a69051c3b4990b9da9111b826096486f25
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 終南家業卷第一, id: KR6k0219_X_1a-juan-start, juan_n: 1a, jhead: 終南家業卷第一}
-  - {type: 其他, offset: 0, content: 教觀撮要, id: KR6k0219_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1248, content: 三觀塵露, id: KR6k0219_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 1252, content: 前文, id: KR6k0219_X_1a-mulu-3, level: '2'}
-  - {type: 其他, offset: 1507, content: 第一引本文, id: KR6k0219_X_1a-mulu-4, level: '2'}
-  - {type: 其他, offset: 1765, content: 第二敘釋, id: KR6k0219_X_1a-mulu-5, level: '2'}
-  - {type: 其他, offset: 4950, content: 第三示立意, id: KR6k0219_X_1a-mulu-6, level: '2'}
-  - {type: 其他, offset: 5688, content: 第四決異傳, id: KR6k0219_X_1a-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 教觀撮要, id: KR6k0219_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1248, content: 三觀塵露, id: KR6k0219_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1252, content: 前文, id: KR6k0219_X_1a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1507, content: 第一引本文, id: KR6k0219_X_1a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1765, content: 第二敘釋, id: KR6k0219_X_1a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4950, content: 第三示立意, id: KR6k0219_X_1a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5688, content: 第四決異傳, id: KR6k0219_X_1a-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13760, content: 終南家業卷上本, id: KR6k0219_X_1a-juan-end, juan_n: 1a, jhead: 終南家業卷上本}
 metadata:
   title: 終南家業
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X59/X59n1109.xml
     old_id: X59n1109
-hash: sha256:303b6eadaa1e454bac98ba4977330e6a6e52436c4a882e533e97957a2aa889f4
+hash: sha256:e9dcf4a20cc37a0099e187d0eec3bb292ecb19a55446616993c2a6a2479dd414
